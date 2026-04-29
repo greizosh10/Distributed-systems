@@ -1,0 +1,4 @@
+kili;12345;Development_b12620e9;Development;Manager
+yoril;12345;Development_8d393234;Development;Manager;true;true;true;true
+uio;12345;Development_78a7223d;Development;Employee;true;true;false;false
+uiri;12345;Development_29ef9c10;Development;Employee;false;true;true;false
